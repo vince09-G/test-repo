@@ -1,6 +1,8 @@
-if name:
-    print("name already exist")
+name=input("enter your name: ")
+if name != "":
+    print(f"welcome {name}")
 
 else:
-    name=takudzwa
+    name= "vince"
     print(name)
+    print(f"welcome {name}")    
